@@ -1,0 +1,37 @@
+/* Quantidade: {
+    height: 75,
+    width: 50,
+    padding:5,
+    backgroundColor: "#484858",
+    borderRadius: 5,
+    justifyContent: "center",
+    alignItems: "center",
+    position: "absolute",
+    bottom: -35,
+    right: 50,
+    
+    } */
+
+/* <Top style={styles.Top}></Top> */
+    /* Top: {
+    flex: 1,
+    backgroundColor: "purple",
+    position: "relative",
+    zIndex: 10
+    }, */
+
+     /* <Quantidade style={styles.Quantidade}></Quantidade> */
+
+     /* <Bottom style={styles.Bottom}></Bottom> */
+     /* Bottom: {
+      flex: 1,
+      backgroundColor: "#fff",
+      padding: 20,
+      borderTopRightRadius: 40
+
+    }, */
+
+     /* Text: {
+    fontSize: 25,
+    color: "black"
+  }, */
